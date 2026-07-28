@@ -1,0 +1,59 @@
+PROVENANCE AND LICENSE NOTICE
+
+Brother WiFi Setup — a community revival of Brother Industries'
+"Wireless Device Setup Wizard" for modern macOS.
+
+1. PROVENANCE
+
+This project is derived, via decompilation, from SetupWizard.jar
+(circa 2008), a utility created and distributed free of charge by
+Brother Industries, Ltd. as part of its printer driver packages.
+The original program code, artwork, help text, and configuration
+data remain the copyrighted property of Brother Industries, Ltd.
+No claim of ownership over that material is made here, and no
+license to it is granted or implied by this project.
+
+The decompilation and modification were performed solely to restore
+interoperability between Brother's discontinued wireless printers and
+current versions of macOS, on which the original utility no longer
+runs. Brother's published guidance for macOS 10.15 and later no longer
+offers this utility as an option.
+
+2. MODIFICATIONS AND NEW CODE
+
+Modifications to the derived source (replacement of the removed
+com.apple.mrj APIs, modernization of internals, user-interface
+revisions) and code newly written for this project (unit tests,
+extracted utility classes, build scripts, macOS app bundle
+integration) are copyright (c) 2025-2026 Eric Richey and are made
+available free of charge for personal use, study, and modification.
+Because they are inseparable from the derived work, no broader
+license (such as MIT) is claimed for the project as a whole.
+
+3. THIRD-PARTY SOFTWARE
+
+This project bundles FlatLaf (https://github.com/JFormDesigner/FlatLaf),
+copyright FormDev Software GmbH, licensed under the Apache License,
+Version 2.0.
+
+4. RIGHTS HOLDERS
+
+This project is not affiliated with, endorsed by, or supported by
+Brother Industries, Ltd. It exists to keep working hardware out of
+landfills. If you represent Brother Industries and have concerns
+about this project, open an issue on the project repository; the
+maintainer will comply promptly with any legitimate request,
+including removal.
+
+5. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+This software configures printer network settings via SNMP. Use at
+your own risk: verify your WiFi credentials before applying settings,
+and consult Brother's official support channels for recovery
+procedures if needed.

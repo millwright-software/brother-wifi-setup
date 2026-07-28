@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- WiFi icon -->
+  <g fill="none" stroke="#3b82f6" stroke-width="6" stroke-linecap="round">
+    <!-- Outer arc -->
+    <path d="M15 50 Q50 15 85 50" opacity="0.5"/>
+    <!-- Middle arc -->
+    <path d="M28 55 Q50 30 72 55" opacity="0.7"/>
+    <!-- Inner arc -->
+    <path d="M40 60 Q50 45 60 60" opacity="0.9"/>
+  </g>
+  <!-- Center dot -->
+  <circle cx="50" cy="70" r="8" fill="#3b82f6"/>
+</svg>

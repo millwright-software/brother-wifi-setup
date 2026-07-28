@@ -1,0 +1,271 @@
+WS01000010,Wireless Setup Wizard
+WS01000020,for Windows 10/11 or later
+WS01000030,for macOS 10.15 (Catalina) or later
+WS01000040,2.0
+WS02010010,Welcome
+WS02010020,Welcome to the Wireless Setup Wizard
+WS02010030,This wizard will help you configure WiFi on your Brother printer.
+WS02010040,Before you begin:
+WS02010050,Make sure your computer is connected to your WiFi network.
+WS02010060,Connect your Brother printer via Ethernet cable and power it on.
+WS02010070,
+WS03010010,Searching for printers...
+WS03020010,Select Your Printer
+WS03020020,The following printers were found on your network.
+WS03020030,Select the printer you want to configure and click "Next".
+WS03020040,Name
+WS03020050,IP Address
+WS03020060,MAC Address
+WS03020070,Printer Name
+WS03020080,Location
+WS03020090,Note:
+WS03020100,No printers showing? Try disabling your firewall temporarily and click Refresh.
+WS03020130,Not Configured
+WS04000010,IP Address Settings
+WS04000020,Configure the IP address for your printer's WiFi connection
+WS04000030,&Get IP address automatically (recommended)
+WS04000050,&Use static IP address
+WS04000060,IP &Address
+WS04000070,Subnet &mask
+WS04000080,&Gateway
+WS05020010,WiFi Network Name
+WS05020020,Enter the name of the WiFi network your printer will connect to.
+WS05020030,Network &Name (SSID)
+WS05020040,&This is a direct device-to-device connection (no router)
+WS05020060,&Channel
+WS05030010,Looking for WiFi networks...
+WS05040010,Available WiFi Networks
+WS05040020,Select the WiFi network your printer will connect to.
+WS05040040,Name (SSID)
+WS05040050,Channel
+WS05040060,Type
+WS05040070,Signal
+WS05040080,Router
+WS05040090,Direct
+WS05040100,If your network doesn't appear, click "Add" to enter it manually.
+WS05040110,802.11b/g (11Mbps/54Mbps)
+WS05040120,802.11b (11Mbps)
+WS05040130,802.11g (54Mbps)
+WS05040140,802.11a (54Mbps)
+WS05060010,Security Warning
+WS05060020,This WiFi network has no security enabled. Your connection will not be encrypted.
+WS05060030,Do you want to continue anyway?
+WS05060040,Name (SSID) :
+WS06000010,Enter Password
+WS06000020,Enter the password for your WiFi network
+WS06000030,Authentication &Method
+WS06000040,&Encryption Type
+WS06000050,WiFi &Password
+WS06000060,&Confirm Password
+WS06000070,Name (SSID) :
+WS07000010,Confirm Your Settings
+WS07000020,Review your settings and click "Next" to apply them to your printer
+WS07000030,&Print a test page after applying settings
+WS07000040,Target Printer:
+WS07000050,WiFi Settings
+WS07000060,Connection Type
+WS07000070,Router-based
+WS07000080,Direct (device-to-device)
+WS07000090,Name (SSID)
+WS07000100,After clicking "Next", a Network Configuration page will print. Check it to verify your WiFi connection status.
+WS07000150,Auto
+WS07000190,IP Address
+WS07000200,Subnet mask
+WS07000210,Gateway
+WS07000220,Channel
+WS07000230,Authentication
+WS07000240,Encryption
+WS07000250,EAP Authentication
+WS07000270,&Change IP Address
+WS08010010,Applying settings... Please wait...
+WS08020010,Setup Complete
+WS08020020,Your printer is now configured for WiFi. You can disconnect the Ethernet cable.
+WS08020030,The printer may take a minute to connect. If it doesn't connect, check your password and try again.
+WS08020040,&Configure another printer
+WS09000010,Setup Complete!
+WS09000020,Your Brother printer is now connected to WiFi. Disconnect the Ethernet cable now.
+WS09000030,To add the printer to your Mac:
+WS09000040,1. Open System Settings > Printers & Scanners
+WS09000050,2. Click the + button to add a printer
+WS09000060,3. Select your Brother printer from the list
+WS09000070,4. macOS includes drivers for most Brother printers
+WS09000080,5. If prompted, download additional software from Brother
+WS09000090,Tip: The printer may take a minute to appear after connecting to WiFi.
+WS09000100,Click "Finish" when ready.
+WS09000110,&Done
+WS09000120,
+WS16000010,Wireless Network Settings
+WS16000020,Specify the Wireless Network name:
+WS16000030,Na&me (SSID)
+WS16000040,&Authentication Method
+WS16000060,&Encryption Mode
+WS16000080,Network &Key
+WS16000100,C&onfirm Network Key
+WS16000110,&Channel
+WS20000010,Authentication Method and Encryption Mode
+WS20000020,Configure the Authentication Method and Encryption mode
+WS20000030,Name (SSID) :
+WS20000040,&Authentication Method
+WS20000050,&Encryption Mode
+WS20000060,WEP Key&1
+WS20000070,WEP Key&2
+WS20000080,WEP Key&3
+WS20000090,WEP Key&4
+WS20000100,&Passphrase
+WS21000010,LEAP/EAP-FAST Authentication
+WS21000020,Configure the Authentication Method and Encryption mode
+WS21000030,Name (SSID) :
+WS21000040,LEAP/EAP-FAST Authentication
+WS21000050,&User ID
+WS21000060,User &Password
+WS21000070,&Confirm User Password
+WS25000010,Connect your printer to your router or computer using an Ethernet cable, then click "Next".
+WS25000020,&I don't have an Ethernet cable.
+WS25000030,Connect Your Printer
+WS26000010,You can now disconnect the Ethernet cable from your printer.
+WS26000020,Disconnect Ethernet Cable
+WS26000030,Your printer is now set up for WiFi.
+WS26000040,Disconnect the Ethernet cable and click "Finish". 
+WS27000010,Changing the Computer's Wireless Settings
+WS27000020,To manually configure the printer's WiFi from this computer, you must temporarily change the wireless settings on this computer.
+WS27000030,Before continuing, please make a note of the current wireless network settings.
+WS27000040,In particular, please note the following:
+WS27000050,Communication Mode (Infrastructure / Ad-hoc)
+WS27000060,Channel(1-14) (if applicable)
+WS27000070,Network Name (SSID / ESSID)
+WS27000080,Authentication Method (Open System / Shared Key)
+WS27000090,Encryption Mode (None / WEP / Other ..)
+WS27000100,Encryption Key
+WS27000110,Please contact your network administrator or refer to your computer's user's guide for more information.
+WS27000120,Click "Next" to continue.
+WS28000010,Changing the Computer's Wireless Settings
+WS28000020,To communicate with your printer, change your computer's wireless settings to:
+WS28000030,Communication Mode :
+WS28000040,Channel :
+WS28000050,Network Name (SSID)* :
+WS28000060,Encryption Mode :
+WS28000070,* Case sensitive
+WS28000080,Please contact your network administrator or refer to your computer's user's guide for more information.
+WS28000090,When you have configured the wireless network settings, click "Next" to continue.
+WS28000100,Ad-hoc
+WS28000110,11
+WS28000120,SETUP
+WS28000130,None
+WS28000140,(if applicable)
+WS28000150,&Checked and confirmed
+WS29000010,Changing the Computer's Wireless Settings
+WS29000020,Your computer must use the same wireless settings as your printer to communicate with it.
+WS29000030,Please manually apply the following wireless settings on your computer:
+WS29000040,Communication Mode :
+WS29000050,Channel :
+WS29000060,Network Name (SSID)* :
+WS29000070,Authentication Method :
+WS29000080,Encryption Mode :
+WS29000090,WEP Key :
+WS29000100,* Case sensitive
+WS29000110,Please contact your network administrator or refer to your computer's user's guide for more information.
+WS29000120,"Wireless Setup" is now complete. Please remember to restore the firewall, to the original settings. When you have configured the wireless network settings, click "Next" to continue.
+WS29000130,(if applicable)
+WS29000200,&Checked and confirmed
+WS29000210,Please contact your network administrator or refer to your computer's user's guide for more information.
+WS29000220,"Wireless Setup" is now complete. Please remember to restore the firewall, to the original settings.
+WS30000010,Please Select Network Interface
+WS30000020,Multiple network interfaces found. Select the one connected to your printer.
+WS30000030,Wireless Interface
+WS31000010,Finishing Wireless Configuration
+WS31000020,This wizard will restore the computer's wireless settings to their previous configuration.
+WS31000030,If your computer cannot communicate with the printer, restart your computer and try again. Check the WiFi settings on both devices if the problem persists.
+WS32000010,Finishing Wireless Configuration
+WS32000020,This wizard will restore the computer's wireless settings to their previous configuration.
+WS32000030,If installation fails, restart your computer and try again. Select "Driver Install Only" from the software installer.
+WS32000040,If problems persist, check the WiFi settings on both your computer and printer.
+WS40000010,Check Connection Status
+WS40000020,Look at the printed configuration page. Find the Wireless Link Status field and check if it shows Link OK.
+WS40000030,What does your printed page show?
+WS40000040,Link OK - Connected successfully
+WS40000050,Failed To Associate - Connection failed
+WS41000010,Connection Failed
+WS41000020,Your printer could not connect to the WiFi network. This is usually due to an incorrect password.
+WS41000030,Check the printed Network Configuration page for details, then click "Start Over" to try again.
+WS98010010,Configuration Error
+WS98010020,Could not apply settings to your printer. Check that the password is correct.
+WS98010030,Make sure the printer is powered on and connected, then try again.
+WS98020010,Connection Error
+WS98020020,Cannot communicate with the printer.
+WS98020030,Verify the Ethernet cable is connected and both devices share the same network.
+WS98030010,Communication Error
+WS98030020,The printer may be too far from your router or computer for a good WiFi signal. Try moving them closer together.
+WS98030030,Make sure the printer is powered on and connected, then try again.
+WS98040010,No Printers Found
+WS98040020,Make sure your printer is connected via Ethernet and powered on.
+WS98040030,If your computer has multiple network connections (Ethernet, WiFi, VPN), try disabling all except the one connected to your printer.
+WS98050010,Invalid WEP Key
+WS98050020,(Text WEP Key - regular letters and numbers)
+WS98050030,The WEP key you entered is invalid.
+WS98050060,Enter 5 or 13 text characters. For example:
+WS98050040,64(40) bit WEP   : "Hello"
+WS98050050,128(104) bit WEP : "Wirelesscomms"
+WS98060010,Invalid Network Key
+WS98060020,(Hexadecimal WEP Key - characters 0-9 and A-F only)
+WS98060030,You did not correctly enter the WEP key information.
+WS98060040,Enter 10 or 26 digits of hexadecimal data. For example:
+WS98060050,64(40) bit WEP   : "71f2234aba"
+WS98060060,128(104) bit WEP : "71f2234ab56cd709e5412aa3ba"
+WS98070010,Exit Setup?
+WS98070020,WiFi setup is not complete.
+WS98070030,Your printer won't be connected to WiFi if you exit now.
+WS98070040,
+WS98070050,
+WS98080010,Passwords Don't Match
+WS98080020,The passwords you entered don't match.
+WS98080030,Please re-enter both password fields with the same password.
+WS98090010,Initializing, please wait...
+WS98100010,WiFi Password Too Short
+WS98100020,WiFi passwords must be 8-63 characters.
+WS98100030,
+WS98110010,Invalid ID
+WS98110020,User ID must be 1-64 characters.
+WS98120010,LEAP Password Too Short
+WS98120020,LEAP passwords must be 1-32 characters.
+WS98130010,Information
+WS98130020,Unable to use this computer's WiFi to configure your printer. Trying another method. Click "OK" to continue.
+WS98140010,LEAP Passwords Don't Match
+WS98140020,The passwords you entered don't match.
+WS98140030,Please re-enter both password fields with the same password.
+WS99010010,OK
+WS99010020,Cancel
+WS99010030,E&xit
+WS99010040,< &Back
+WS99010050,&Next >
+WS99010060,&Help
+WS99010070,&Refresh
+WS99010080,&Add
+WS99010090,&Resume
+WS99010100,&Advanced
+WS99010110,&Finish
+WS99010120,&Start Over
+WS99020100,None (Open)
+WS99020110,WEP (Legacy)
+WS99020120,WPA / WPA2-PSK
+WS99020130,WPA(802.1x)
+WS99020140,WPA(802.11i)
+WS99020150,WPA2
+WS99020160,LEAP
+WS99020170,EAP-FAST/None
+WS99020180,EAP-FAST/MSCHAPv2
+WS99020190,EAP-FAST/GTC
+WS99020200,None
+WS99020210,WEP
+WS99020220,TKIP
+WS99020230,AES
+WS99020240,CKIP
+WS99020300,EAP-MD5
+WS99020310,EAP-TLS
+WS99020320,EAP-TTLS
+WS99020330,PEAP
+WS99020340,LEAP
+WS99020350,EAP-FAST
+WS99020500,EAP-FAST/TLS
+WS05050010,Enter the name of the WiFi network you want to add.
+WS05050020,Network &Name (SSID)
+W999999999,2.0

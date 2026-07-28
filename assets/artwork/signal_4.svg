@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50">
+  <!-- Signal bars - 4 bars (excellent) -->
+  <rect x="5" y="35" width="8" height="10" rx="2" fill="#22c55e"/>
+  <rect x="17" y="28" width="8" height="17" rx="2" fill="#22c55e"/>
+  <rect x="29" y="18" width="8" height="27" rx="2" fill="#22c55e"/>
+  <rect x="41" y="8" width="8" height="37" rx="2" fill="#22c55e"/>
+</svg>

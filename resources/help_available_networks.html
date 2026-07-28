@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Available WiFi Networks</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f7;
+            color: #1d1d1f;
+        }
+        h1 { font-size: 24px; font-weight: 600; margin-bottom: 20px; }
+        h2 { font-size: 18px; font-weight: 600; margin-top: 24px; margin-bottom: 12px; }
+        p { margin-bottom: 16px; }
+        .tip {
+            background: #fff;
+            border-left: 4px solid #0071e3;
+            padding: 12px 16px;
+            margin: 16px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .tip-title { font-weight: 600; margin-bottom: 4px; }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        table { border-collapse: collapse; width: 100%; margin: 16px 0; }
+        th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid #d2d2d7; }
+        th { background: #fff; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <h1>Available WiFi Networks</h1>
+
+    <p>This screen shows all WiFi networks your printer can detect. Select the network you want your printer to connect to.</p>
+
+    <h2>Understanding the List</h2>
+    <table>
+        <tr><th>Column</th><th>Description</th></tr>
+        <tr><td>Signal</td><td>Signal strength (more bars = stronger signal)</td></tr>
+        <tr><td>Name (SSID)</td><td>The name of the WiFi network</td></tr>
+        <tr><td>Security</td><td>Whether the network requires a password</td></tr>
+    </table>
+
+    <h2>Choosing a Network</h2>
+    <ul>
+        <li>Select your home WiFi network from the list</li>
+        <li>Choose a network with good signal strength when possible</li>
+        <li>Networks marked "Open" don't require a password</li>
+    </ul>
+
+    <div class="tip">
+        <div class="tip-title">Network Not Showing?</div>
+        <ul>
+            <li>Click <strong>Refresh</strong> to scan again</li>
+            <li>Make sure your router is powered on</li>
+            <li>Move your printer closer to the router</li>
+            <li>Click <strong>Add</strong> to enter the network name manually</li>
+        </ul>
+    </div>
+
+    <h2>Hidden Networks</h2>
+    <p>Some networks are configured to hide their name. If your network doesn't appear in the list, click <strong>Add</strong> and enter the network name (SSID) manually.</p>
+</body>
+</html>

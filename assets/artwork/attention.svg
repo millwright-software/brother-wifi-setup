@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Warning triangle -->
+  <path d="M50 10 L95 85 L5 85 Z" fill="#f59e0b" stroke="#d97706" stroke-width="2"/>
+
+  <!-- Exclamation mark -->
+  <rect x="45" y="30" width="10" height="30" rx="3" fill="white"/>
+  <circle cx="50" cy="72" r="6" fill="white"/>
+</svg>

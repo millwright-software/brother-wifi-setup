@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IP Address Settings</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f7;
+            color: #1d1d1f;
+        }
+        h1 { font-size: 24px; font-weight: 600; margin-bottom: 20px; }
+        h2 { font-size: 18px; font-weight: 600; margin-top: 24px; margin-bottom: 12px; }
+        p { margin-bottom: 16px; }
+        .tip {
+            background: #fff;
+            border-left: 4px solid #0071e3;
+            padding: 12px 16px;
+            margin: 16px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .tip-title { font-weight: 600; margin-bottom: 4px; }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+    </style>
+</head>
+<body>
+    <h1>IP Address Settings</h1>
+
+    <p>Your printer needs an IP address to communicate on your network. Most home networks handle this automatically.</p>
+
+    <h2>Automatic (Recommended)</h2>
+    <p>Select <strong>"Get IP address automatically (DHCP)"</strong> if:</p>
+    <ul>
+        <li>You have a typical home network</li>
+        <li>Your router assigns IP addresses automatically</li>
+        <li>You're not sure which option to choose</li>
+    </ul>
+
+    <div class="tip">
+        <div class="tip-title">For Most Users</div>
+        The automatic option works for nearly all home WiFi networks. Your router will assign an IP address to your printer just like it does for your phone and other devices.
+    </div>
+
+    <h2>Static IP Address</h2>
+    <p>Select <strong>"Use static IP address"</strong> only if:</p>
+    <ul>
+        <li>Your network administrator told you to use a specific IP</li>
+        <li>You need your printer to always have the same address</li>
+        <li>Your network doesn't have a DHCP server</li>
+    </ul>
+
+    <p>If using a static IP, you'll need to enter:</p>
+    <ul>
+        <li><strong>IP Address</strong> - The address for your printer (e.g., 192.168.1.100)</li>
+        <li><strong>Subnet Mask</strong> - Usually 255.255.255.0</li>
+        <li><strong>Gateway</strong> - Your router's IP address</li>
+    </ul>
+</body>
+</html>
