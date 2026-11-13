@@ -27,3 +27,6 @@ Brother WiFi Setup.app/Contents/Resources/BrotherWiFiSetup.jar
 # Original Brother binary kept locally for reference, not redistributed
 /SetupWizard.jar
 SetupWizard-fixed.jar
+
+# Skill symlinks made by link-skills.sh -- machine-specific, local only.
+.claude/skills/
