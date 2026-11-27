@@ -18,6 +18,8 @@ public class SetupWizard {
     static int debugLevel = 0;
     static int exitstatus = 0;
     static int securityRoute = 0;
+    /** Held for the life of the process; see main(). */
+    static java.nio.channels.FileLock instanceLock;
 
     public static void main(String[] args) throws IOException {
         if (debugLevel > 0) {
@@ -25,12 +27,19 @@ public class SetupWizard {
             System.err.println(new StringBuilder().append("OS and version :").append(System.getProperty("os.name")).append(" ").append(System.getProperty("os.version")).toString());
         }
         try {
+            // Single-instance guard. The original exited whenever the lock
+            // file existed, so a file left behind by a force-quit or crash
+            // made every later launch exit silently with no window. Hold an
+            // OS-level lock instead: it is released when the process dies,
+            // however it dies, so a leftover file never blocks a launch.
             File lockfile = new File(lockfilename);
-            if (lockfile.exists()) {
+            lockfile.deleteOnExit();
+            java.nio.channels.FileChannel lockChannel =
+                    new java.io.RandomAccessFile(lockfile, "rw").getChannel();
+            instanceLock = lockChannel.tryLock();
+            if (instanceLock == null) {
                 System.exit(exitstatus);
             }
-            lockfile.createNewFile();
-            lockfile.deleteOnExit();
         } catch (IOException e) {
             if (debugLevel > 0) {
                 System.err.println(e);

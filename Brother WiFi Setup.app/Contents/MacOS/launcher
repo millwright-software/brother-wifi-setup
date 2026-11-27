@@ -1,5 +1,4 @@
 #!/bin/bash
 DIR="$(cd "$(dirname "$0")/../Resources" && pwd)"
-rm -f /tmp/SetupWiz.lock
 cd "$DIR"
 java -jar "$DIR/BrotherWiFiSetup.jar"
