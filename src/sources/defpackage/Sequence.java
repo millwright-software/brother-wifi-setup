@@ -2569,7 +2569,31 @@ public class Sequence implements ActionListener, Runnable {
                     combo2.setSelectedItem(encstr);
                 }
             } catch (Exception e7) {
-                // Auto-selection failed, user will need to select manually
+                // Auto-selection failed; the secured-network default below still applies
+            }
+            // The simplified password page has no auth/encryption controls, so
+            // whatever is selected here is final. These printers' scans report
+            // a modern WPA2 network as WEP (or as a mode the list does not
+            // offer), which left the page validating the password as a WEP key.
+            // For a secured infrastructure network, use WPA/WPA2-PSK: AES unless
+            // the scan explicitly says TKIP.
+            if (combo1 == this.parent.contents[5].p08jComboBox1
+                    && this.parent.curWLanMode < 2
+                    && this.parent.currentDevice.isSecuredWirelessNetwork) {
+                String wpaPsk = this.parent.message.getMessage("WS99020120");
+                combo1.setSelectedItem(wpaPsk);
+                if (wpaPsk.equals(combo1.getSelectedItem())) {
+                    manageAuthCombo();
+                    int detectedEnc = 0;
+                    try {
+                        detectedEnc = ((AsnInteger) this.parent.currentDevice.getValue("1.3.6.1.4.1.2435.2.4.3.100.11.11.1.0")).getValue();
+                    } catch (Exception e8) {
+                    }
+                    String tkip = this.parent.message.getMessage("WS99020220");
+                    String aes = this.parent.message.getMessage("WS99020230");
+                    combo2.setSelectedItem(detectedEnc == Integer.parseInt(this.parent.conf.get("WS99020220")) ? tkip : aes);
+                    manageEncCombo();
+                }
             }
         } catch (Exception e6) {
         }

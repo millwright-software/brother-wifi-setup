@@ -67,9 +67,11 @@ public class Network extends AbstractCommunication {
         if (authMode <= 1 && encryptMode <= 1) {
             return "Open";
         }
-        // WEP
+        // The scan says WEP. These printers' scans report a modern WPA2
+        // network that way, so the label would contradict the router; the
+        // password page treats it as WPA/WPA2-PSK (Sequence.setupAuthCombo).
         if (encryptMode == 2) {
-            return "WEP";
+            return "Secured";
         }
         // WPA2
         if (authMode == 6) {

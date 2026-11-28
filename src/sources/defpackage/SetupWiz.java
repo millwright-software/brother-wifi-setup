@@ -28,7 +28,7 @@ public class SetupWiz extends JDialog implements ActionListener {
     static int AddDialogWidth = 520;
     static int SplashTimer = 2000;
     static String IniFileName = "wdsw.ini";
-    public static final String PROGRAM_VERSION = "1.1.3";
+    public static final String PROGRAM_VERSION = "1.1.4";
     Config conf;
     String title;
     Panel[] contents;
